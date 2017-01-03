@@ -1,1 +1,2 @@
-Welcome to the BandcampDownloader wiki!
+## Index
+* [Settings file](https://github.com/Otiel/BandcampDownloader/wiki/Settings-file)
