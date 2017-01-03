@@ -26,3 +26,5 @@ The formula used to compute the time to wait before trying again a download is t
   * `"DownloadMaxTries": 7`
   * `"DownloadRetryCooldown": 0.2`
   * `"DownloadRetryExponential": 2.0`
+
+*References: comments by @ajsnyde on [#13](https://github.com/Otiel/BandcampDownloader/issues/13)*
